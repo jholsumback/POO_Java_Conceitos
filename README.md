@@ -30,7 +30,7 @@ Este projeto foi desenvolvido para praticar os principais conceitos de **Program
 
 - Nome: Jhonatan Sumback da Silva  
 - Matrícula: 252735605  
-- Curso: Engenharia de Software  
+- Curso: Análise e desenvolvimento de sistemas  
 
 ---
 
